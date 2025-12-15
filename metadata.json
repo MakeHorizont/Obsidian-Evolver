@@ -1,0 +1,5 @@
+{
+  "name": "Obsidian Evolver",
+  "description": "An intelligent vault architect for Obsidian projects. Visualizes structure, manages versions, and uses AI to evolve knowledge bases via systemic refactoring.",
+  "requestFramePermissions": []
+}
